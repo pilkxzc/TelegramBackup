@@ -1,0 +1,14 @@
+# Залежності для TelegramBackup
+# Dependencies for TelegramBackup
+
+# Основний клієнт Telegram API
+# Main Telegram API client
+telethon
+
+# Шаблонування HTML
+# HTML templating
+jinja2
+
+# Парсинг HTML
+# HTML parsing
+beautifulsoup4
